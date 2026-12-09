@@ -1,0 +1,47 @@
+:root{
+    --main-color: purple
+    --bg-color: lavender
+    --text-size: 24px
+    --space: 20px
+    --redius: 10px
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    gap: var(--space);
+    padding: var(--space);
+    flex-wrap: wrap;
+    background-color: rgb(51, 61, 65);
+}
+.box1, .box2{
+background: var(--bg-color-lavender);
+padding: var(--space);
+border-radius: var( --redius- 10px);
+width: 250px;
+}
+h2{
+color: var(--bg-color-lavender);
+font-size: var( --text-size- 24px);
+}
+p{
+    color: #151414;
+}
+button{
+        background: var(--bg-color-lavender);
+        color: rgb(244, 244, 244);
+        padding: 10px;
+        border: 2px solid white;
+        border-radius: var(--redius);
+    }
+button:hover{
+    background: black;
+}
+@media ( max-width:600px)
+{
+    body{
+        flex-direction: column
+    }
+    .box1, .box2{
+        width: 100%;
+    }
+}

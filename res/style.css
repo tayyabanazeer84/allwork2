@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+} */
+
+body {
+    font-family: Arial;
+    background: #241078;
+    color: white;
+}
+
+/* Header */
+.header {
+    min-height: 100px;
+    padding: 20px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+    background-color: #251078;
+    background-image:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 35px,
+            #ffffff0c 36px,
+            #ffffff0c 38px
+        );
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-family: cursive;
+    font-size: 43px;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.navbar a {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #d8c8ff;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 15px 4%;
+    background: #6550b8;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.breadcrumb a {
+    color: white;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    color: #eee5ff;
+}
+
+/* Hero */
+.hero {
+    min-height: 600px;
+    padding: 50px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+
+    background-color: #3011a0;
+    background-image:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 50px,
+            #ffffff12 51px,
+            #ffffff12 53px
+        );
+}
+
+.hero-text {
+    flex: 1 1 280px;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-family: cursive;
+    font-size: clamp(40px, 6vw, 75px);
+    font-style: italic;
+}
+
+.hero-text h2 {
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.1;
+    margin: 10px 0 20px;
+}
+
+.hero-text p {
+    font-size: 20px;
+}
+
+/* Chocolate Wrapper */
+.chocolate {
+    flex: 1 1 350px;
+    max-width: 650px;
+    width: 100%;
+}
+
+.wrapper {
+    position: relative;
+    min-height: 300px;
+    padding: 30px;
+    overflow: hidden;
+    border: 5px solid #91c9ff;
+    border-radius: 12px;
+    background: linear-gradient(
+        120deg,
+        #1686ed,
+        #55b8ff,
+        #0870d5
+    );
+    box-shadow: 0 15px 35px #10004470;
+    transform: rotate(-2deg);
+}
+
+.wrapper-logo {
+    display: block;
+    font-family: cursive;
+    font-size: clamp(30px, 5vw, 55px);
+    font-style: italic;
+    font-weight: bold;
+}
+
+.wrapper h2 {
+    font-size: clamp(40px, 6vw, 75px);
+    line-height: 0.9;
+    margin-top: 10px;
+}
+
+.chocolate-piece {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: 35px;
+    bottom: -15px;
+    transform: rotate(-20deg);
+    border: 8px solid #d9b2a1;
+    border-radius: 8px;
+    background: linear-gradient(
+        135deg,
+        #6b351e,
+        #b9794e,
+        #4a2114
+    );
+    box-shadow: 0 5px 15px #00000060;
+}
+
+/* Content Sections */
+.content {
+    min-height: 250px;
+    padding: 70px 20px;
+    text-align: center;
+    background: #f8f5ff;
+    color: #281078;
+    border-bottom: 1px solid #ddd;
+}
+
+.content h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    padding: 25px 15px;
+    text-align: center;
+    background: #18064e;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .header {
+        justify-content: center;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 36px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .breadcrumb {
+        gap: 8px;
+        font-size: 10px;
+    }
+
+}
